@@ -1,0 +1,21 @@
+[package]
+name = "port-manager"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+axum = "0.7"
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_Networking_WinSock",
+    "Win32_System_Threading",
+    "Wdk_System_SystemServices",
+] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+chrono = "0.4"
+serde = { version = "1", features = ["derive"] }
+tower-http = { version = "0.5", features = ["fs"] }
+mime_guess = "2"
